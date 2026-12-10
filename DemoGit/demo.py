@@ -16,6 +16,10 @@ def dividir(a, b):
     return a / b
 
 
+def potencia(a, b):
+    return a ** b
+
+
 def main():
     a = 10
     b = 2
@@ -23,6 +27,7 @@ def main():
     print(f"Resta: {restar(a, b)}")
     print(f"Multiplicación: {multiplicar(a, b)}")
     print(f"División: {dividir(a, b)}")
+    print(f"Potencia: {potencia(a, b)}")
 
 
 if __name__ == "__main__":
